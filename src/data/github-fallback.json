@@ -1,0 +1,475 @@
+{
+  "username": "hirvak",
+  "fetchedAt": "2026-12-04T04:59:25.962Z",
+  "source": "fallback",
+  "repos": [
+    {
+      "name": "imdb-sentiment-analysis-simplernn",
+      "fullName": "hirvak/imdb-sentiment-analysis-simplernn",
+      "description": "Sentiment analysis of IMDB movie reviews using a Simple RNN, with an interactive Streamlit web app for real-time predictions.",
+      "htmlUrl": "https://github.com/hirvak/imdb-sentiment-analysis-simplernn",
+      "homepage": null,
+      "topics": [],
+      "languages": [
+        "Jupyter Notebook",
+        "Python"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-11-14T10:57:34Z",
+      "fork": false,
+      "archived": false,
+      "latestCommit": {
+        "sha": "0e660bb",
+        "message": "Initial commit: IMDB sentiment analysis with Simple RNN and Streamlit app",
+        "date": "2026-11-14T10:57:01Z",
+        "url": "https://github.com/hirvak/imdb-sentiment-analysis-simplernn/commit/0e660bb"
+      },
+      "commitActivity12w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Campus-Complaint-Portal",
+      "fullName": "hirvak/Campus-Complaint-Portal",
+      "description": "A complaint management system designed to simplify reporting, tracking, assignment, and resolution of campus-related issues through a centralized web application.",
+      "htmlUrl": "https://github.com/hirvak/Campus-Complaint-Portal",
+      "homepage": null,
+      "topics": [],
+      "languages": [
+        "JavaScript"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-11-03T09:53:47Z",
+      "fork": false,
+      "archived": false,
+      "latestCommit": {
+        "sha": "c2b0bcf",
+        "message": "Fix heading formatting in README.md",
+        "date": "2026-11-03T09:53:46Z",
+        "url": "https://github.com/hirvak/Campus-Complaint-Portal/commit/c2b0bcf"
+      },
+      "commitActivity12w": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "hirva-portfolio",
+      "fullName": "hirvak/hirva-portfolio",
+      "description": null,
+      "htmlUrl": "https://github.com/hirvak/hirva-portfolio",
+      "homepage": "https://hirva-portfolio.vercel.app",
+      "topics": [],
+      "languages": [
+        "JavaScript"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-09-25T12:58:04Z",
+      "fork": false,
+      "archived": false,
+      "latestCommit": {
+        "sha": "f45b0dc",
+        "message": "fix: ignore node_modules",
+        "date": "2026-09-25T12:57:57Z",
+        "url": "https://github.com/hirvak/hirva-portfolio/commit/f45b0dc"
+      },
+      "commitActivity12w": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "PeoplePay360",
+      "fullName": "hirvak/PeoplePay360",
+      "description": null,
+      "htmlUrl": "https://github.com/hirvak/PeoplePay360",
+      "homepage": null,
+      "topics": [],
+      "languages": [
+        "JavaScript"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-09-06T04:36:22Z",
+      "fork": false,
+      "archived": false,
+      "latestCommit": {
+        "sha": "662db05",
+        "message": "feat: complete PeoplePay360 frontend integration and UX updates",
+        "date": "2026-09-06T04:35:32Z",
+        "url": "https://github.com/hirvak/PeoplePay360/commit/662db05"
+      },
+      "commitActivity12w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "demojenkins",
+      "fullName": "hirvak/demojenkins",
+      "description": null,
+      "htmlUrl": "https://github.com/hirvak/demojenkins",
+      "homepage": null,
+      "topics": [],
+      "languages": [
+        "HTML"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-09-03T04:35:51Z",
+      "fork": false,
+      "archived": false,
+      "latestCommit": {
+        "sha": "d539eac",
+        "message": "Update README with demo Jenkins test information",
+        "date": "2026-09-03T04:35:51Z",
+        "url": "https://github.com/hirvak/demojenkins/commit/d539eac"
+      },
+      "commitActivity12w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "AI-Research-Agent",
+      "fullName": "hirvak/AI-Research-Agent",
+      "description": null,
+      "htmlUrl": "https://github.com/hirvak/AI-Research-Agent",
+      "homepage": null,
+      "topics": [],
+      "languages": [
+        "TypeScript"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-07-27T04:03:28Z",
+      "fork": false,
+      "archived": false,
+      "latestCommit": {
+        "sha": "4911691",
+        "message": "Initial commit",
+        "date": "2026-07-27T04:02:19Z",
+        "url": "https://github.com/hirvak/AI-Research-Agent/commit/4911691"
+      },
+      "commitActivity12w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "TransitOps",
+      "fullName": "hirvak/TransitOps",
+      "description": "Smart Transport Operations Platform",
+      "htmlUrl": "https://github.com/hirvak/TransitOps",
+      "homepage": null,
+      "topics": [],
+      "languages": [
+        "TypeScript"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-07-12T11:38:14Z",
+      "fork": false,
+      "archived": false,
+      "latestCommit": {
+        "sha": "4fd5801",
+        "message": "frontend",
+        "date": "2026-07-12T11:38:07Z",
+        "url": "https://github.com/hirvak/TransitOps/commit/4fd5801"
+      },
+      "commitActivity12w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "food-calories-prediction",
+      "fullName": "hirvak/food-calories-prediction",
+      "description": null,
+      "htmlUrl": "https://github.com/hirvak/food-calories-prediction",
+      "homepage": null,
+      "topics": [],
+      "languages": [
+        "TypeScript",
+        "Python",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Mako"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-07-08T15:24:28Z",
+      "fork": false,
+      "archived": false,
+      "latestCommit": {
+        "sha": "c089b7c",
+        "message": "Implement manual meal entry, daily streak tracking, and food display improvements",
+        "date": "2026-07-08T15:24:20Z",
+        "url": "https://github.com/hirvak/food-calories-prediction/commit/c089b7c"
+      },
+      "commitActivity12w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Titanic-API",
+      "fullName": "hirvak/Titanic-API",
+      "description": null,
+      "htmlUrl": "https://github.com/hirvak/Titanic-API",
+      "homepage": null,
+      "topics": [],
+      "languages": [
+        "Python"
+      ],
+      "stars": 0,
+      "pushedAt": "2026-06-16T09:37:59Z",
+      "fork": false,
+      "archived": false,
+      "latestCommit": {
+        "sha": "7b22fe8",
+        "message": "Initial commit",
+        "date": "2026-06-16T09:37:03Z",
+        "url": "https://github.com/hirvak/Titanic-API/commit/7b22fe8"
+      },
+      "commitActivity12w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Top-50-Indian-Companies-ML",
+      "fullName": "hirvak/Top-50-Indian-Companies-ML",
+      "description": "Machine Learning project to analyze and predict insights related to top Indian companies",
+      "htmlUrl": "https://github.com/hirvak/Top-50-Indian-Companies-ML",
+      "homepage": null,
+      "topics": [],
+      "languages": [
+        "Jupyter Notebook"
+      ],
+      "stars": 0,
+      "pushedAt": "2025-12-19T04:20:10Z",
+      "fork": false,
+      "archived": false,
+      "latestCommit": {
+        "sha": "cecb0af",
+        "message": "Create README.md",
+        "date": "2025-12-19T04:20:10Z",
+        "url": "https://github.com/hirvak/Top-50-Indian-Companies-ML/commit/cecb0af"
+      },
+      "commitActivity12w": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "pullRequests": [
+    {
+      "id": 5599870911,
+      "number": 121,
+      "repo": "selimfirat/pysad",
+      "repoUrl": "https://github.com/selimfirat/pysad",
+      "title": "feat: add type hints to utils",
+      "url": "https://github.com/selimfirat/pysad/pull/121",
+      "status": "merged",
+      "createdAt": "2026-09-27T05:01:06Z",
+      "mergedAt": "2026-09-27T21:27:42Z",
+      "updatedAt": "2026-10-16T01:01:26Z"
+    },
+    {
+      "id": 5691305177,
+      "number": 420,
+      "repo": "brekkylab/backlot",
+      "repoUrl": "https://github.com/brekkylab/backlot",
+      "title": "linear: serve issues newest first",
+      "url": "https://github.com/brekkylab/backlot/pull/420",
+      "status": "merged",
+      "createdAt": "2026-10-03T16:11:22Z",
+      "mergedAt": "2026-10-05T08:17:51Z",
+      "updatedAt": "2026-10-05T08:17:51Z"
+    },
+    {
+      "id": 5608974240,
+      "number": 230,
+      "repo": "StellarCanary/ProtocolCanary-Fixtures",
+      "repoUrl": "https://github.com/StellarCanary/ProtocolCanary-Fixtures",
+      "title": "test: reject non-array RPC assert value",
+      "url": "https://github.com/StellarCanary/ProtocolCanary-Fixtures/pull/230",
+      "status": "closed",
+      "createdAt": "2026-09-28T03:41:26Z",
+      "mergedAt": null,
+      "updatedAt": "2026-10-05T07:12:36Z"
+    },
+    {
+      "id": 5603364008,
+      "number": 16,
+      "repo": "cassieliang6709/mindbridge",
+      "repoUrl": "https://github.com/cassieliang6709/mindbridge",
+      "title": "test: make Python suite runnable with pytest",
+      "url": "https://github.com/cassieliang6709/mindbridge/pull/16",
+      "status": "closed",
+      "createdAt": "2026-09-27T14:17:17Z",
+      "mergedAt": null,
+      "updatedAt": "2026-09-28T02:17:27Z"
+    },
+    {
+      "id": 5586709919,
+      "number": 235,
+      "repo": "ahb-sjsu/turboquant-pro",
+      "repoUrl": "https://github.com/ahb-sjsu/turboquant-pro",
+      "title": "feat: add weight plan pinning",
+      "url": "https://github.com/ahb-sjsu/turboquant-pro/pull/235",
+      "status": "merged",
+      "createdAt": "2026-09-25T18:14:12Z",
+      "mergedAt": "2026-09-25T19:22:18Z",
+      "updatedAt": "2026-09-25T19:22:19Z"
+    },
+    {
+      "id": 5578040969,
+      "number": 249,
+      "repo": "codeforstartups/dynavec",
+      "repoUrl": "https://github.com/codeforstartups/dynavec",
+      "title": "test(metadata): Strengthen generated document-metadata tests",
+      "url": "https://github.com/codeforstartups/dynavec/pull/249",
+      "status": "merged",
+      "createdAt": "2026-09-25T04:15:04Z",
+      "mergedAt": "2026-09-25T05:14:22Z",
+      "updatedAt": "2026-09-25T05:14:23Z"
+    }
+  ],
+  "latestActivity": [
+    {
+      "repo": "imdb-sentiment-analysis-simplernn",
+      "message": "Initial commit: IMDB sentiment analysis with Simple RNN and Streamlit app",
+      "date": "2026-11-14T10:57:01Z",
+      "sha": "0e660bb",
+      "url": "https://github.com/hirvak/imdb-sentiment-analysis-simplernn/commit/0e660bb"
+    },
+    {
+      "repo": "Campus-Complaint-Portal",
+      "message": "Fix heading formatting in README.md",
+      "date": "2026-11-03T09:53:46Z",
+      "sha": "c2b0bcf",
+      "url": "https://github.com/hirvak/Campus-Complaint-Portal/commit/c2b0bcf"
+    },
+    {
+      "repo": "hirva-portfolio",
+      "message": "fix: ignore node_modules",
+      "date": "2026-09-25T12:57:57Z",
+      "sha": "f45b0dc",
+      "url": "https://github.com/hirvak/hirva-portfolio/commit/f45b0dc"
+    },
+    {
+      "repo": "PeoplePay360",
+      "message": "feat: complete PeoplePay360 frontend integration and UX updates",
+      "date": "2026-09-06T04:35:32Z",
+      "sha": "662db05",
+      "url": "https://github.com/hirvak/PeoplePay360/commit/662db05"
+    },
+    {
+      "repo": "demojenkins",
+      "message": "Update README with demo Jenkins test information",
+      "date": "2026-09-03T04:35:51Z",
+      "sha": "d539eac",
+      "url": "https://github.com/hirvak/demojenkins/commit/d539eac"
+    }
+  ],
+  "calendar": null
+}

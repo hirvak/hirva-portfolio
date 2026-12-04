@@ -1,5 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
-  <rect width="100" height="100" rx="22" fill="#171717"/>
-  <rect x="3" y="3" width="94" height="94" rx="19" stroke="#F59E0B" stroke-width="4" stroke-opacity="0.8"/>
-  <text x="50%" y="56%" dominant-baseline="middle" text-anchor="middle" fill="#F59E0B" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="44" letter-spacing="1">HK</text>
+  <style>
+    .bg { fill: #201510; }
+    .ring { stroke: #d9a971; }
+    .txt { fill: #f6ede3; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #ffffff; }
+      .ring { stroke: #6b3410; }
+      .txt { fill: #2b1a10; }
+    }
+  </style>
+  <rect class="bg" width="100" height="100" rx="22" />
+  <rect class="ring" x="4" y="4" width="92" height="92" rx="18" stroke-width="4" stroke-opacity="0.85" />
+  <text class="txt" x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="42" letter-spacing="1">HK</text>
 </svg>

@@ -1,23 +1,46 @@
 <!DOCTYPE html>
-<html lang="en" class="light scroll-smooth">
+<html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Hirva Kansara | Portfolio</title>
-    <meta name="description" content="Personal Developer Portfolio of Hirva Kansara - Backend Developer, AI/ML & Computer Vision Enthusiast." />
-    
+    <title>Hirva Kansara — Backend &amp; AI/ML Developer</title>
+    <meta name="description" content="Portfolio of Hirva Kansara — Backend Developer, AI/ML &amp; Computer Vision Enthusiast. B.Tech CSBS at PDEU." />
+
     <!-- Open Graph Metadata -->
-    <meta property="og:title" content="Hirva Kansara | Portfolio" />
-    <meta property="og:description" content="Personal Developer Portfolio of Hirva Kansara - Backend Developer, AI/ML & Computer Vision Enthusiast." />
+    <meta property="og:title" content="Hirva Kansara — Backend &amp; AI/ML Developer" />
+    <meta property="og:description" content="I build backend systems that stay fast under load, secure under access control, and reliable in production." />
     <meta property="og:type" content="website" />
-    
-    <!-- Google Fonts: DM Sans (Primary/Headings/Body), JetBrains Mono (Technical/Code) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <meta property="og:url" content="https://hirva-portfolio.vercel.app" />
+    <meta property="og:image" content="https://hirva-portfolio.vercel.app/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hirva Kansara — Backend &amp; AI/ML Developer" />
+    <meta name="twitter:description" content="Backend Developer · AI/ML &amp; Computer Vision Enthusiast." />
+    <meta name="twitter:image" content="https://hirva-portfolio.vercel.app/og.png" />
+
+    <!-- Prevent theme flash: default to system theme, respect localStorage override -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved ? saved === 'dark' : prefersDark;
+          var root = document.documentElement;
+          root.classList.toggle('dark', isDark);
+          root.classList.toggle('light', !isDark);
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- Google Fonts: Fraunces (600), IBM Plex Sans (400/500/600), IBM Plex Mono (400/500/600) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body class="bg-[#fafaf8] text-[#171717] antialiased selection:bg-[#F59E0B] selection:text-white transition-colors duration-300">
+  <body class="bg-bg text-ink antialiased selection:bg-accent-soft selection:text-ink">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

@@ -8,33 +8,44 @@ export default {
   theme: {
     extend: {
       colors: {
+        bg: 'var(--bg)',
+        surface: 'var(--surface)',
+        'surface-2': 'var(--surface-2)',
+        line: 'var(--line)',
+        ink: 'var(--ink)',
+        muted: 'var(--muted)',
+        brown: {
+          900: 'var(--brown-900)',
+          700: 'var(--brown-700)',
+          500: 'var(--brown-500)',
+          300: 'var(--brown-300)',
+        },
         accent: {
-          DEFAULT: '#F59E0B',
-          hover: '#D97706',
-          light: '#FEF3C7',
+          DEFAULT: 'var(--accent)',
+          soft: 'var(--accent-soft)',
+          ink: 'var(--on-accent)',
+          softInk: 'var(--accent)',
         },
-        light: {
-          bg: '#fafaf8',
-          card: '#ffffff',
-          border: '#e5e7eb',
-          text: '#171717',
-          muted: '#5f6368'
-        },
-        dark: {
-          bg: '#0f1117',
-          card: '#181b24',
-          border: '#272c3b',
-          text: '#f3f4f6',
-          muted: '#9ca3af'
-        }
       },
       fontFamily: {
-        sans: ['"DM Sans"', 'sans-serif'],
-        heading: ['"DM Sans"', 'sans-serif'],
-        body: ['"DM Sans"', 'sans-serif'],
-        mono: ['"JetBrains Mono"', 'monospace'],
-      }
+        serif: ['"Fraunces"', 'Georgia', 'serif'],
+        heading: ['"Fraunces"', 'Georgia', 'serif'],
+        sans: ['"IBM Plex Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+        body: ['"IBM Plex Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+      },
+      fontSize: {
+        xs: ['0.85rem', { lineHeight: '1.45' }],
+        base: ['1.0625rem', { lineHeight: '1.65' }],
+        lg: ['1.2rem', { lineHeight: '1.5' }],
+        '2xl': ['1.7rem', { lineHeight: '1.25' }],
+        display: ['clamp(2.8rem, 8vw, 5.2rem)', { lineHeight: '1.05', letterSpacing: '-0.025em' }],
+      },
+      borderRadius: {
+        surface: '16px',
+        control: '10px',
+      },
     },
   },
   plugins: [],
-}
+};
